@@ -22,7 +22,9 @@ coverage_minimum: 80
 turbo_remote: auto
 release_type: node
 npm_publish: false
-license: apache-2.0
+# Keep the project's Apache LICENSE and NOTICE under repository control.
+# This also protects them when runtime templates are synced with --force.
+license: preserve
 git_workflow: direct
 merge_strategy: squash
 codeql: auto

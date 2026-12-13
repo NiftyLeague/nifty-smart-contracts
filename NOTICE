@@ -1,7 +1,15 @@
-Copyright (C) 2026 0xPlayerOne
+Nifty League
+Copyright (C) 2026 Nifty League Inc. and contributors.
 
-This repository is distributed under the GNU Affero General Public License
-version 3 or later (AGPL-3.0-or-later). The complete license text is available
-at https://www.gnu.org/licenses/agpl-3.0.txt.
+The company-owned software in this repository is provided under the
+Apache License, Version 2.0. The full license is in LICENSE and at
+https://www.apache.org/licenses/LICENSE-2.0.
 
-Individual files may retain their original copyright and license notices.
+Individual files and third-party components retain their applicable
+copyright, license, and attribution notices. Copyright remains with the
+respective rightsholders. Existing permissions validly granted for code
+or content in earlier releases remain available under their terms.
+
+See LICENSING.md for the scope of the software license and separately
+licensed material. No trademark or endorsement permission is granted
+except as provided by the applicable license or law.

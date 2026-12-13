@@ -202,3 +202,8 @@ Email [andy@niftyleague.com](mailto:andy@niftyleague.com)
 or
 
 Join the [Nifty League Discord Server](https://discord.gg/niftyleague) and message a admin
+
+## Licensing
+
+Company software uses [Apache License 2.0](LICENSE). See [LICENSING.md](LICENSING.md)
+for file-specific terms, third-party notices, and the separate treatment of content.
